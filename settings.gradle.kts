@@ -6,3 +6,5 @@
  */
 
 rootProject.name = "boardgame_engine"
+
+include("engine-core", "game-risk", "server")
